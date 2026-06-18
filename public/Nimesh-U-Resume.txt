@@ -1,0 +1,40 @@
+NIMESH U
+Creative Developer | Integrated MCA Student | Kerala, India
+
+This resume snapshot was generated from public GitHub data and user-confirmed details on April 22, 2026.
+
+Links
+- LinkedIn: https://www.linkedin.com/in/nimesh-u-59b63b211
+- GitHub: https://github.com/n13sh
+
+Profile
+Integrated MCA student with a strong interest in full-stack development, interactive interfaces, product-minded web experiences, and creative software experimentation.
+
+Public Projects
+- Evolution Prime
+  Workout helper concept with a live Vercel deployment.
+  Repo: https://github.com/n13sh/evolution-prime
+  Live: https://evolution-prime.vercel.app
+
+- Vox Agent
+  Voice agent demo exploring interaction and web presentation.
+  Repo: https://github.com/n13sh/vox-agent
+  Live: https://vox-agent-six.vercel.app
+
+- Vox Voice Demo
+  Compact voice-focused demo with live deployment.
+  Repo: https://github.com/n13sh/vox-voice-demo
+  Live: https://vox-voice-demo.vercel.app
+
+- Debate Engine
+  Interactive logic experiment.
+  Repo: https://github.com/n13sh/debate_engin11l
+
+Skills
+- Frontend: Next.js, React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS
+- Product Building: Motion design, interactive UI, creative prototyping
+- Tools: GitHub, Vercel, VS Code
+- Experiments: Voice demos, AI-adjacent prototyping, shipped web concepts
+
+Note
+Replace this text file with a final PDF resume when you are ready. The site is already wired to download the file from /public/Nimesh-U-Resume.txt.
